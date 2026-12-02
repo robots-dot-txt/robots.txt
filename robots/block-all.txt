@@ -1,0 +1,6 @@
+# robots.txt: block every crawler, for staging and private sites
+# From robots-dot-txt (https://github.com/robots-dot-txt/robots.txt), AI bots from AI Bots DB (https://aibotsdb.com).
+# Updated weekly. Add your own rules and a "Sitemap:" line, then save it as /robots.txt on your site.
+
+User-agent: *
+Disallow: /

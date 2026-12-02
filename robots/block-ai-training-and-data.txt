@@ -1,0 +1,82 @@
+# robots.txt: block AI training bots and AI data collectors, keep AI search, AI assistants and search engines
+# From robots-dot-txt (https://github.com/robots-dot-txt/robots.txt), AI bots from AI Bots DB (https://aibotsdb.com).
+# Updated weekly. Add your own rules and a "Sitemap:" line, then save it as /robots.txt on your site.
+
+User-agent: *
+Allow: /
+
+# AI bots (training, data-provider): 73 bots from AI Bots DB, https://aibotsdb.com
+User-agent: AgentDataBot
+User-agent: AI2Bot
+User-agent: Ai2Bot-Dolma
+User-agent: aiHitBot
+User-agent: Amazonbot
+User-agent: ApifyBot
+User-agent: ApifyWebsiteContentCrawler
+User-agent: Applebot-Extended
+User-agent: Awario
+User-agent: bedrockbot
+User-agent: BixelBot
+User-agent: Bravebot
+User-agent: Brightbot
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: ChatGLM-Spider
+User-agent: ClaudeBot
+User-agent: CloudflareBrowserRenderingCrawler
+User-agent: cohere-training-data-crawler
+User-agent: Cotoyogi
+User-agent: CragCrawler
+User-agent: Crawlspace
+User-agent: Datenbank Crawler
+User-agent: DeepSeekBot
+User-agent: Diffbot
+User-agent: EchoboxBot
+User-agent: ElevenlabsCrawler
+User-agent: ERNIEBot
+User-agent: ExaBot
+User-agent: Factset_spyderbot
+User-agent: FirecrawlAgent
+User-agent: FriendlyCrawler
+User-agent: Google-Extended
+User-agent: GPTBot
+User-agent: HenkBot
+User-agent: Hunyuan
+User-agent: ICC-Crawler
+User-agent: ImagesiftBot
+User-agent: imageSpider
+User-agent: img2dataset
+User-agent: ISSCyberRiskCrawler
+User-agent: Kangaroo Bot
+User-agent: KimiBot
+User-agent: laion-huggingface-processor
+User-agent: LAIONDownloader
+User-agent: Linguee Bot
+User-agent: meta-externalagent
+User-agent: MistralAI-Training
+User-agent: MoonshotBot
+User-agent: Mozilla-Tabstack
+User-agent: MyCentralAIScraperBot
+User-agent: NagetBot
+User-agent: netEstate Imprint Crawler
+User-agent: newsai
+User-agent: omgili
+User-agent: PanguBot
+User-agent: Panscient
+User-agent: Querit-SearchBot
+User-agent: QueritBot
+User-agent: QwenBot
+User-agent: SBIntuitionsBot
+User-agent: ShapBot
+User-agent: Sidetrade indexer bot
+User-agent: TavilyBot
+User-agent: TerraCotta
+User-agent: TikTokSpider
+User-agent: Timpibot
+User-agent: VelenPublicWebCrawler
+User-agent: WARDBot
+User-agent: Webzio-Extended
+User-agent: xAI-Grok
+User-agent: YandexAdditionalBot
+User-agent: YiBot
+Disallow: /

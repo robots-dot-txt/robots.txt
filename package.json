@@ -27,8 +27,14 @@
   "sideEffects": false,
   "exports": {
     ".": {
-      "import": { "types": "./src/index.d.ts", "default": "./src/index.js" },
-      "require": { "types": "./src/index.d.cts", "default": "./cjs/index.cjs" }
+      "import": {
+        "types": "./src/index.d.ts",
+        "default": "./src/index.js"
+      },
+      "require": {
+        "types": "./src/index.d.cts",
+        "default": "./cjs/index.cjs"
+      }
     },
     "./package.json": "./package.json"
   },
@@ -51,9 +57,9 @@
     "access": "public"
   },
   "scripts": {
-    "build": "node scripts/build-cjs.mjs",
-    "build:check": "node scripts/build-cjs.mjs --check",
-    "sync": "node scripts/sync-ai-bots.mjs && node scripts/build-cjs.mjs",
+    "build": "node scripts/build-cjs.mjs && node scripts/build-files.mjs",
+    "build:check": "node scripts/build-cjs.mjs --check && node scripts/build-files.mjs --check",
+    "sync": "node scripts/sync-ai-bots.mjs && npm run build",
     "test": "node --test test/core.test.js test/web.test.js test/cli.test.js test/cjs.test.cjs",
     "ci": "npm run build:check && npm test"
   }

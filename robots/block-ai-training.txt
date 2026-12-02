@@ -1,0 +1,57 @@
+# robots.txt: block AI training bots, keep AI search, AI assistants and search engines
+# From robots-dot-txt (https://github.com/robots-dot-txt/robots.txt), AI bots from AI Bots DB (https://aibotsdb.com).
+# Updated weekly. Add your own rules and a "Sitemap:" line, then save it as /robots.txt on your site.
+
+User-agent: *
+Allow: /
+
+# AI bots (training): 48 bots from AI Bots DB, https://aibotsdb.com
+User-agent: AI2Bot
+User-agent: Ai2Bot-Dolma
+User-agent: aiHitBot
+User-agent: Amazonbot
+User-agent: Applebot-Extended
+User-agent: Awario
+User-agent: Bytespider
+User-agent: ChatGLM-Spider
+User-agent: ClaudeBot
+User-agent: cohere-training-data-crawler
+User-agent: Cotoyogi
+User-agent: Datenbank Crawler
+User-agent: DeepSeekBot
+User-agent: ElevenlabsCrawler
+User-agent: ERNIEBot
+User-agent: Factset_spyderbot
+User-agent: FriendlyCrawler
+User-agent: Google-Extended
+User-agent: GPTBot
+User-agent: Hunyuan
+User-agent: ICC-Crawler
+User-agent: imageSpider
+User-agent: img2dataset
+User-agent: ISSCyberRiskCrawler
+User-agent: Kangaroo Bot
+User-agent: KimiBot
+User-agent: laion-huggingface-processor
+User-agent: LAIONDownloader
+User-agent: Linguee Bot
+User-agent: meta-externalagent
+User-agent: MistralAI-Training
+User-agent: MoonshotBot
+User-agent: MyCentralAIScraperBot
+User-agent: NagetBot
+User-agent: netEstate Imprint Crawler
+User-agent: newsai
+User-agent: PanguBot
+User-agent: Panscient
+User-agent: QwenBot
+User-agent: SBIntuitionsBot
+User-agent: Sidetrade indexer bot
+User-agent: TikTokSpider
+User-agent: VelenPublicWebCrawler
+User-agent: WARDBot
+User-agent: Webzio-Extended
+User-agent: xAI-Grok
+User-agent: YandexAdditionalBot
+User-agent: YiBot
+Disallow: /

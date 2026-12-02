@@ -19,7 +19,7 @@ see which AI bots a site blocks, and block AI bots in one line. One tiny package
 
 **check** · **validate** · **test** · **parse** · **generate** · **AI bots** · **CLI** · **no dependencies**
 
-[Command line](#%EF%B8%8F-command-line) · [JavaScript](#-javascript--typescript) · [Block AI bots](#-block-ai-bots) · [How matching works](#-how-matching-works) · [Validation rules](#-validation-rules) · [Contribute](#-contributing) · [Sponsor](#-sponsors)
+[Download](#%EF%B8%8F-download-a-ready-made-robotstxt) · [Command line](#%EF%B8%8F-command-line) · [JavaScript](#-javascript--typescript) · [Block AI bots](#-block-ai-bots) · [How matching works](#-how-matching-works) · [Validation rules](#-validation-rules) · [Contribute](#-contributing) · [Sponsor](#-sponsors)
 
 ⭐ **Star this repo** if it helps &nbsp;·&nbsp; 🐞 **[Found a problem?](https://github.com/robots-dot-txt/robots.txt/issues/new?template=bug.yml)** &nbsp;·&nbsp; 💖 **[Sponsor the project](#-sponsors)**
 
@@ -51,6 +51,25 @@ Sitemap: https://example.com/sitemap.xml
 ```
 
 Each `User-agent` group applies to the crawlers it names; `*` is everyone else. It is a request, not a lock: well-behaved crawlers follow it, others may not.
+
+## ⬇️ Download a ready-made robots.txt
+
+No install needed. Pick a file, add your own rules and a `Sitemap:` line, and save it as `/robots.txt` on your site. The AI bot lists are refreshed every week from [AI Bots DB](https://aibotsdb.com).
+
+| File | What it does | Download |
+|---|---|---|
+| **Block all AI bots** | Blocks every known AI bot (170+). Search engines like Google and Bing still crawl normally | [View](robots/block-ai.txt) · [⬇ Download](https://raw.githubusercontent.com/robots-dot-txt/robots.txt/main/robots/block-ai.txt) |
+| **Block AI training** | Stops AI companies training on your content. AI search and assistants like ChatGPT search can still find and cite you | [View](robots/block-ai-training.txt) · [⬇ Download](https://raw.githubusercontent.com/robots-dot-txt/robots.txt/main/robots/block-ai-training.txt) |
+| **Block AI training and data collectors** | Also blocks crawlers that sell data to AI companies, like Common Crawl. AI search still works | [View](robots/block-ai-training-and-data.txt) · [⬇ Download](https://raw.githubusercontent.com/robots-dot-txt/robots.txt/main/robots/block-ai-training-and-data.txt) |
+| **Block everything** | Blocks every crawler. For staging, test and private sites only | [View](robots/block-all.txt) · [⬇ Download](https://raw.githubusercontent.com/robots-dot-txt/robots.txt/main/robots/block-all.txt) |
+
+Or download from the command line:
+
+```sh
+curl -o robots.txt https://raw.githubusercontent.com/robots-dot-txt/robots.txt/main/robots/block-ai-training.txt
+```
+
+Need something custom? [Generate your own](#-block-ai-bots) with exactly the bots and rules you want.
 
 ## ⌨️ Command line
 
