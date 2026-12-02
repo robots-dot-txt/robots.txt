@@ -1,11 +1,11 @@
 # robots.txt: block AI training bots, keep AI search, AI assistants and search engines
-# From robots-dot-txt (https://github.com/robots-dot-txt/robots.txt), AI bots from AI Bots DB (https://aibotsdb.com).
+# From https://github.com/robots-dot-txt/robots.txt
 # Updated weekly. Add your own rules and a "Sitemap:" line, then save it as /robots.txt on your site.
 
 User-agent: *
 Allow: /
 
-# AI bots (training): 48 bots from AI Bots DB, https://aibotsdb.com
+# AI bots (training): 48 bots
 User-agent: AI2Bot
 User-agent: Ai2Bot-Dolma
 User-agent: aiHitBot

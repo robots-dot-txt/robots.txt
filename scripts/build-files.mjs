@@ -8,7 +8,7 @@ import { generate, validate } from '../src/index.js';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const check = process.argv.includes('--check');
 const HEADER = (what) =>
-  `robots.txt: ${what}\nFrom robots-dot-txt (https://github.com/robots-dot-txt/robots.txt), AI bots from AI Bots DB (https://aibotsdb.com).\nUpdated weekly. Add your own rules and a "Sitemap:" line, then save it as /robots.txt on your site.`;
+  `robots.txt: ${what}\nFrom https://github.com/robots-dot-txt/robots.txt\nUpdated weekly. Add your own rules and a "Sitemap:" line, then save it as /robots.txt on your site.`;
 
 const FILES = {
   'block-ai.txt': generate({ comment: HEADER('block every AI bot, keep search engines'), blockAI: true }),

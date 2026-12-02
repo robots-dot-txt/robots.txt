@@ -385,7 +385,7 @@ export function generate(options = {}) {
     const bots = aiBots.filter((b) => purposes.includes(b.purpose) && !keep.has(b.token.toLowerCase()) && !named.has(b.token.toLowerCase()));
     if (bots.length) {
       const label = purposes.length === AI_PURPOSES.length ? 'all purposes' : purposes.join(', ');
-      out.push('', `# AI bots (${label}): ${plural(bots.length, 'bot')} from AI Bots DB, https://aibotsdb.com`);
+      out.push('', `# AI bots (${label}): ${plural(bots.length, 'bot')}`);
       for (const b of bots) out.push(`User-agent: ${b.token}`);
       out.push('Disallow: /');
     }

@@ -54,7 +54,7 @@ Each `User-agent` group applies to the crawlers it names; `*` is everyone else. 
 
 ## ⬇️ Download a ready-made robots.txt
 
-No install needed. Pick a file, add your own rules and a `Sitemap:` line, and save it as `/robots.txt` on your site. The AI bot lists are refreshed every week from [AI Bots DB](https://aibotsdb.com).
+No install needed. Pick a file, add your own rules and a `Sitemap:` line, and save it as `/robots.txt` on your site. The AI bot lists are kept up to date every week.
 
 | File | What it does | Download |
 |---|---|---|
