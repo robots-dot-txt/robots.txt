@@ -1,0 +1,60 @@
+{
+  "name": "@robotstxt/robots.txt",
+  "version": "1.0.0",
+  "description": "Check, test and generate robots.txt files. Validate with line numbers, test any URL for any crawler (RFC 9309), see which AI bots a site blocks, and block AI bots in one line.",
+  "keywords": [
+    "robots.txt",
+    "robots-txt",
+    "robotstxt",
+    "robots",
+    "rfc9309",
+    "crawler",
+    "ai-bots",
+    "gptbot",
+    "seo",
+    "validator",
+    "parser",
+    "generator"
+  ],
+  "homepage": "https://github.com/robots-dot-txt/robots.txt#readme",
+  "bugs": "https://github.com/robots-dot-txt/robots.txt/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/robots-dot-txt/robots.txt.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "import": { "types": "./src/index.d.ts", "default": "./src/index.js" },
+      "require": { "types": "./src/index.d.cts", "default": "./cjs/index.cjs" }
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./cjs/index.cjs",
+  "module": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "bin": {
+    "robots-dot-txt": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "cjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "node scripts/build-cjs.mjs",
+    "build:check": "node scripts/build-cjs.mjs --check",
+    "sync": "node scripts/sync-ai-bots.mjs && node scripts/build-cjs.mjs",
+    "test": "node --test test/core.test.js test/web.test.js test/cli.test.js test/cjs.test.cjs",
+    "ci": "npm run build:check && npm test"
+  }
+}

@@ -1,0 +1,30 @@
+name: 🐞 Wrong result or bug
+description: A robots.txt is read, validated or tested wrongly, or something breaks
+title: 'Bug: '
+labels: ['bug']
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Website or robots.txt URL
+      description: The site or file you used, if public.
+      placeholder: https://example.com/robots.txt
+  - type: textarea
+    id: command
+    attributes:
+      label: Command or code you ran
+      render: sh
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what you expected
+      description: For matching questions, say which crawler and path, and what Google's robots.txt tester or the crawler's docs say.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of "npm ls @robotstxt/robots.txt" and "node -v".

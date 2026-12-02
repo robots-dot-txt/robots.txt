@@ -1,0 +1,29 @@
+name: Sync AI bots
+
+# Keeps src/ai-bots.js in step with AI Bots DB (https://aibotsdb.com).
+on:
+  schedule:
+    - cron: '30 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npm run sync
+      - run: npm test
+      - name: Commit if the list changed
+        run: |
+          if git diff --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/ai-bots.js cjs/ai-bots.cjs
+          git commit -m "data: sync AI bots from AI Bots DB ($(date -u +%Y-%m-%d))"
+          git push

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4c0519"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0" r="0.8">
+      <stop offset="0" stop-color="#f43f5e" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#f43f5e" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#020617" flood-opacity=".55"/>
+    </filter>
+    <clipPath id="win"><rect x="80" y="70" width="1240" height="680" rx="14"/></clipPath>
+  </defs>
+
+  <rect width="1400" height="820" fill="url(#bg)"/>
+  <rect width="1400" height="820" fill="url(#glow)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="80" y="70" width="1240" height="680" rx="14" fill="#0b1120"/>
+  </g>
+  <g clip-path="url(#win)">
+    <rect x="80" y="70" width="1240" height="46" fill="#111a2e"/>
+    <line x1="80" y1="116" x2="1320" y2="116" stroke="#1e293b"/>
+  </g>
+  <rect x="80.5" y="70.5" width="1239" height="679" rx="14" fill="none" stroke="#1e293b"/>
+  <circle cx="108" cy="93" r="7" fill="#ff5f57"/>
+  <circle cx="132" cy="93" r="7" fill="#febc2e"/>
+  <circle cx="156" cy="93" r="7" fill="#28c840"/>
+  <text x="700" y="98" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#64748b">robots-dot-txt — zsh</text>
+
+  <g font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="17">
+    <text x="112" y="162" fill="#e2e8f0"><tspan fill="#fb7185">❯</tspan> robots-dot-txt check <tspan fill="#fda4af">nytimes.com</tspan></text>
+    <text x="112" y="190" fill="#94a3b8">https://www.nytimes.com/robots.txt  (HTTP 200)</text>
+    <text x="136" y="216" fill="#e2e8f0"><tspan fill="#4ade80">✔</tspan> Valid robots.txt: 70 groups, 187 rules, 25 sitemaps</text>
+    <text x="136" y="242" fill="#e2e8f0">AI bots: <tspan fill="#f87171">33 of 172 blocked</tspan> · 1 partly · 138 allowed</text>
+    <text x="160" y="268" fill="#64748b">blocked by purpose: training 8/48 · search 8/32 · user-fetch 6/35 · data-provider 10/25</text>
+
+    <text x="112" y="320" fill="#e2e8f0"><tspan fill="#fb7185">❯</tspan> robots-dot-txt test <tspan fill="#fda4af">nytimes.com</tspan> GPTBot <tspan fill="#fda4af">/section/technology</tspan></text>
+    <text x="112" y="348" fill="#f87171">✖ blocked  <tspan fill="#e2e8f0">/section/technology</tspan></text>
+    <text x="160" y="374" fill="#64748b">"Disallow: /" on line 234 in the "User-agent: GPTBot" group matches.</text>
+
+    <text x="112" y="426" fill="#e2e8f0"><tspan fill="#fb7185">❯</tspan> robots-dot-txt validate <tspan fill="#fda4af">public/robots.txt</tspan></text>
+    <text x="112" y="454" fill="#f87171">✖ Invalid robots.txt: 2 errors</text>
+    <text x="136" y="480" fill="#e2e8f0"><tspan fill="#f87171">✖ line 1</tspan>  "Disallow" comes before any User-agent line, so crawlers ignore it.</text>
+    <text x="136" y="506" fill="#e2e8f0"><tspan fill="#f87171">✖ line 4</tspan>  Sitemap must be a full URL, like "Sitemap: https://example.com/sitemap.xml".</text>
+    <text x="136" y="532" fill="#e2e8f0"><tspan fill="#fbbf24">⚠ line 3</tspan>  "Dissallow" is misspelled. Write "Disallow".</text>
+
+    <text x="112" y="584" fill="#e2e8f0"><tspan fill="#fb7185">❯</tspan> robots-dot-txt generate --block-ai <tspan fill="#fda4af">training</tspan> --sitemap <tspan fill="#fda4af">https://example.com/sitemap.xml</tspan> -o <tspan fill="#fda4af">robots.txt</tspan></text>
+    <text x="112" y="612" fill="#4ade80">✔ Wrote robots.txt</text>
+    <text x="136" y="638" fill="#64748b">48 AI bots blocked (training); search engines and visitors are not affected</text>
+
+    <text x="112" y="690" fill="#e2e8f0"><tspan fill="#fb7185">❯</tspan> <tspan fill="#e2e8f0">▍</tspan></text>
+  </g>
+</svg>
