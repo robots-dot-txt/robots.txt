@@ -248,7 +248,7 @@ robots-dot-txt is free and always will be. It's part of the [AI Bots DB](https:/
 | **[AI Bots DB](https://github.com/ai-bots-db/ai-bots-db)** | Decide **which** AI bots may visit: who runs each one, its official IP ranges, and how to block it |
 | **robots-dot-txt** | Write and test the `robots.txt` that **tells** crawlers what they may visit |
 | **[llms-dot-txt](https://github.com/llms-dot-txt/llms-txt)** | Tell the AI bots you allow **what to read** |
-| **[user-agents.txt](https://github.com/user-agents-txt/user.agents.txt)** | Recognize **every** kind of bot in your traffic |
+| **[user-agents.txt](https://github.com/user-agents-txt/user-agents.txt)** | Recognize **every** kind of bot in your traffic |
 
 ## License
 
